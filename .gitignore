@@ -1,0 +1,7 @@
+.env
+.venv/
+output/
+__pycache__/
+data
+data/
+look_output.txt
